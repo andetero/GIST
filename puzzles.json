@@ -1,5 +1,28 @@
 [
   {
+    "answer": "tidy",
+    "partOfSpeech": "Adjective",
+    "difficulty": "MEDIUM",
+    "sentences": [
+      "There is a quiet satisfaction in seeing everything exactly where it belongs.",
+      "It describes a state that is the opposite of cluttered or chaotic, where surfaces are clear and items are neatly arranged.",
+      "A parent might ask a child to get their room into this condition before having a friend over.",
+      "The word can also describe a sum of money that is impressively large but not extravagant, as in a 'tidy profit.'",
+      "Unlike 'spotless' or 'immaculate,' which suggest deep cleanliness, this adjective focuses specifically on orderly arrangement — things put away, nothing out of place."
+    ],
+    "close": [
+      "tidily",
+      "tidiness",
+      "tidied",
+      "tidying",
+      "neat",
+      "orderly",
+      "organized"
+    ],
+    "id": 272,
+    "date": "2026-12-02"
+  },
+  {
     "answer": "laundry",
     "partOfSpeech": "Noun (singular)",
     "difficulty": "EASY",
