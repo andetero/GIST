@@ -1,5 +1,29 @@
 [
   {
+    "answer": "budget",
+    "partOfSpeech": "Noun (singular)",
+    "difficulty": "MEDIUM",
+    "sentences": [
+      "It is a plan built around numbers, designed to keep spending and income in balance over a set period of time.",
+      "Households, businesses, and governments all rely on one to decide how much money can go toward different needs and goals.",
+      "When a family sits down in January to figure out how much they can spend on groceries, rent, and savings each month, they are creating one.",
+      "Unlike a simple wish list, it requires hard choices — if more money goes to one category, less is available for another.",
+      "A city council votes on one every year to determine exactly how much public money will fund schools, roads, and emergency services."
+    ],
+    "close": [
+      "budgets",
+      "budgeted",
+      "budgeting",
+      "finances",
+      "financial plan",
+      "allowance",
+      "allocation",
+      "spending plan"
+    ],
+    "id": 273,
+    "date": "2026-12-03"
+  },
+  {
     "answer": "tidy",
     "partOfSpeech": "Adjective",
     "difficulty": "MEDIUM",
