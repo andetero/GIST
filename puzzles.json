@@ -1,5 +1,55 @@
 [
   {
+    "answer": "faded",
+    "partOfSpeech": "Adjective",
+    "difficulty": "HARD",
+    "sentences": [
+      "What was once vivid has quietly surrendered its intensity to time.",
+      "Light, repetition, and neglect are its most reliable accomplices, working slowly and without announcement.",
+      "A photograph left in a sunny window, a pair of jeans worn through a hundred washes — both tell the same story.",
+      "Unlike something that is broken or missing, it is still present, just diminished, its original color or brilliance now only a ghost of itself.",
+      "The word describes the specific condition of denim that has gone from deep indigo to a pale, washed-out blue, or ink on an old letter that is barely legible anymore."
+    ],
+    "close": [
+      "fade",
+      "fading",
+      "fades",
+      "dim",
+      "dimmed",
+      "washed-out",
+      "bleached",
+      "pale",
+      "worn"
+    ],
+    "id": 275,
+    "date": "2026-12-05"
+  },
+  {
+    "answer": "stubborn",
+    "partOfSpeech": "Adjective",
+    "difficulty": "HARD",
+    "sentences": [
+      "A rock in a river does not apologize for the current splitting around it.",
+      "This quality is often praised in heroes and condemned in opponents, depending entirely on whose side you're on.",
+      "Doctors encounter it when patients refuse to change habits that are clearly making them sick, no matter how plainly the evidence is laid out.",
+      "Unlike simply being strong-willed or determined, this word implies resistance that persists even after good reasons to change have been offered and understood.",
+      "A child who will not eat a vegetable, a politician who won't admit a mistake, a stain that survives three washes — all share this same unyielding quality."
+    ],
+    "close": [
+      "stubbornly",
+      "stubbornness",
+      "obstinate",
+      "headstrong",
+      "tenacious",
+      "unyielding",
+      "pigheaded",
+      "dogged",
+      "resolute"
+    ],
+    "id": 274,
+    "date": "2026-12-04"
+  },
+  {
     "answer": "budget",
     "partOfSpeech": "Noun (singular)",
     "difficulty": "MEDIUM",
