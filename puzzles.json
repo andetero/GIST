@@ -1,5 +1,29 @@
 [
   {
+    "answer": "fold",
+    "partOfSpeech": "Verb (infinitive)",
+    "difficulty": "WILDCARD",
+    "sentences": [
+      "It is one of the simplest actions a pair of hands can perform, and it transforms flat things into layered ones.",
+      "The technique relies on bringing one part of a surface over to meet another, creating a crisp or gentle crease depending on the material.",
+      "A sheet of paper demonstrates it perfectly: one edge pressed down onto the other produces a clean line that holds its new shape.",
+      "In baking, cooks use this motion to gently combine whipped egg whites into a batter without knocking out the air — a stirring motion would ruin it.",
+      "Unlike wrapping, rolling, or tucking, this specific action doubles a material back on itself along a single axis, which is exactly what an origami crane requires at almost every step."
+    ],
+    "close": [
+      "folding",
+      "folded",
+      "folds",
+      "folder",
+      "crease",
+      "bend",
+      "overlap",
+      "tuck"
+    ],
+    "id": 276,
+    "date": "2026-12-06"
+  },
+  {
     "answer": "faded",
     "partOfSpeech": "Adjective",
     "difficulty": "HARD",
