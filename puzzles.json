@@ -1,5 +1,28 @@
 [
   {
+    "answer": "vacuum",
+    "partOfSpeech": "Noun (singular)",
+    "difficulty": "EASY",
+    "sentences": [
+      "It describes a space completely empty of matter, where even air has been removed.",
+      "In outer space, there is no air or pressure, making it a natural version of this condition.",
+      "At home, most people use a machine that shares this name to suck up dirt and crumbs from their floors.",
+      "That household appliance works by creating a low-pressure zone that pulls in debris, using the same principle that defines the word itself.",
+      "Whether you are running one across a carpet on a Saturday morning or thinking about the airless expanse between stars, the word is the same — a noun describing total emptiness or the device that mimics it."
+    ],
+    "close": [
+      "vacuums",
+      "vacuuming",
+      "vacuumed",
+      "void",
+      "emptiness",
+      "suction",
+      "vac"
+    ],
+    "id": 277,
+    "date": "2026-12-07"
+  },
+  {
     "answer": "fold",
     "partOfSpeech": "Verb (infinitive)",
     "difficulty": "WILDCARD",
