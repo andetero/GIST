@@ -1,5 +1,29 @@
 [
   {
+    "answer": "drip",
+    "partOfSpeech": "Noun (singular)",
+    "difficulty": "EASY",
+    "sentences": [
+      "It is one of the smallest ways that liquid can move, slow and steady, one tiny drop at a time.",
+      "When a faucet isn't turned off all the way, you can hear this sound in the quiet of the night — a soft, rhythmic tap against the sink.",
+      "It is not a pour, not a splash, and not a stream; it falls in individual droplets at a measured pace.",
+      "A leaky pipe in the ceiling will produce this, leaving a small puddle on the floor and a stain spreading slowly outward.",
+      "Plumbers are often called specifically to fix this — the persistent release of single water drops from a faulty tap that can waste gallons over time."
+    ],
+    "close": [
+      "drips",
+      "dripping",
+      "dripped",
+      "dribble",
+      "trickle",
+      "drop",
+      "leak",
+      "seep"
+    ],
+    "id": 278,
+    "date": "2026-12-08"
+  },
+  {
     "answer": "vacuum",
     "partOfSpeech": "Noun (singular)",
     "difficulty": "EASY",
