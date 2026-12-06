@@ -1,5 +1,30 @@
 [
   {
+    "answer": "organize",
+    "partOfSpeech": "Verb",
+    "difficulty": "MEDIUM",
+    "sentences": [
+      "There is a particular satisfaction in turning chaos into order, in making sure everything has a place and a purpose.",
+      "It requires stepping back from the mess, deciding what matters most, and arranging the pieces in a logical sequence.",
+      "A person might do this with a cluttered desk, a busy schedule, or a pile of receipts before filing taxes.",
+      "Unlike simply tidying up, this action involves creating a clear structure — grouping similar things, setting priorities, and establishing a system that others can follow.",
+      "When a team leader calls a meeting, assigns roles, and sets a timeline for a project, they are doing exactly this."
+    ],
+    "close": [
+      "organized",
+      "organizes",
+      "organizing",
+      "organizer",
+      "organisation",
+      "organization",
+      "arrange",
+      "coordinate",
+      "structure"
+    ],
+    "id": 279,
+    "date": "2026-12-09"
+  },
+  {
     "answer": "drip",
     "partOfSpeech": "Noun (singular)",
     "difficulty": "EASY",
