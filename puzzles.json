@@ -1,5 +1,29 @@
 [
   {
+    "answer": "pantry",
+    "partOfSpeech": "Noun (singular)",
+    "difficulty": "MEDIUM",
+    "sentences": [
+      "Many homes have a dedicated space where everyday supplies are kept close at hand but out of sight.",
+      "This room or large cupboard is typically found near the kitchen, designed to keep the household stocked and organized.",
+      "Canned goods, dry pasta, flour, cereal, and cooking oils are the kinds of items you would typically find stored here.",
+      "Unlike a refrigerator, it holds shelf-stable foods, and unlike a general cabinet, it is often a walk-in space or a tall closet devoted entirely to food storage.",
+      "A well-stocked one might have labeled shelves for spices on one side, bulk grains in canisters, and a row of soups ready for a weeknight dinner."
+    ],
+    "close": [
+      "pantries",
+      "larder",
+      "larders",
+      "cupboard",
+      "storeroom",
+      "cellar",
+      "cabinet",
+      "stockroom"
+    ],
+    "id": 280,
+    "date": "2026-12-10"
+  },
+  {
     "answer": "organize",
     "partOfSpeech": "Verb",
     "difficulty": "MEDIUM",
