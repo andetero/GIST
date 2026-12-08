@@ -1,5 +1,29 @@
 [
   {
+    "answer": "frugal",
+    "partOfSpeech": "Adjective",
+    "difficulty": "HARD",
+    "sentences": [
+      "There is a quiet discipline in wanting less than you could have.",
+      "It describes a person who treats every dollar as a small decision worth making carefully.",
+      "The word carries no shame — in fact, it implies a kind of wisdom, a refusal to let spending become thoughtless.",
+      "Unlike 'cheap,' which suggests stinginess or low quality, this word respects both the person and the purpose — it's about deliberate restraint, not reluctance to spend on what truly matters.",
+      "Someone who clips coupons, packs lunch instead of eating out, and drives an older car by choice — not because they can't afford otherwise — is often described this way."
+    ],
+    "close": [
+      "frugality",
+      "frugally",
+      "thrifty",
+      "thrift",
+      "economical",
+      "sparing",
+      "prudent",
+      "careful"
+    ],
+    "id": 281,
+    "date": "2026-12-11"
+  },
+  {
     "answer": "pantry",
     "partOfSpeech": "Noun (singular)",
     "difficulty": "MEDIUM",
