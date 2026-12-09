@@ -1,5 +1,30 @@
 [
   {
+    "answer": "grumble",
+    "partOfSpeech": "Verb",
+    "difficulty": "HARD",
+    "sentences": [
+      "Thunder does it before it fully arrives, and so do certain people who are never quite satisfied.",
+      "It sits somewhere between silence and a real complaint — audible enough to be heard, but too muffled to be taken seriously.",
+      "A person doing this rarely expects a solution; they mostly want to release a low, continuous dissatisfaction into the air around them.",
+      "Unlike a shout or a protest, it stays in the throat and under the breath, more rumble than roar — chronic, but rarely confrontational.",
+      "The office worker who mutters about the broken coffee machine every morning without ever filing a complaint is doing exactly this."
+    ],
+    "close": [
+      "grumbles",
+      "grumbled",
+      "grumbling",
+      "grumbler",
+      "mumble",
+      "mutter",
+      "complain",
+      "grouse",
+      "grouch"
+    ],
+    "id": 282,
+    "date": "2026-12-12"
+  },
+  {
     "answer": "frugal",
     "partOfSpeech": "Adjective",
     "difficulty": "HARD",
