@@ -1,5 +1,29 @@
 [
   {
+    "answer": "latch",
+    "partOfSpeech": "Noun (singular)",
+    "difficulty": "WILDCARD",
+    "sentences": [
+      "It is a small mechanical device that keeps two things securely together until someone deliberately releases it.",
+      "Unlike a lock, it doesn't require a key — just a simple lift, push, or slide to open.",
+      "You'll find one on most garden gates, cabinet doors, and screen doors, often made of metal or plastic.",
+      "It typically consists of a spring-loaded bar or tongue that drops or snaps into a catch or keeper on the door frame.",
+      "When you close a bathroom stall and slide that little bar across until it clicks into place, you've engaged one of these."
+    ],
+    "close": [
+      "latches",
+      "latched",
+      "latching",
+      "clasp",
+      "catch",
+      "fastener",
+      "hook",
+      "bolt"
+    ],
+    "id": 283,
+    "date": "2026-12-13"
+  },
+  {
     "answer": "grumble",
     "partOfSpeech": "Verb",
     "difficulty": "HARD",
