@@ -1,5 +1,52 @@
 [
   {
+    "answer": "sweeping",
+    "partOfSpeech": "Verb (present participle)",
+    "difficulty": "EASY",
+    "sentences": [
+      "This action clears away what has collected on a surface, leaving things neat and clean.",
+      "On a Saturday morning, you might grab a broom and do this across the kitchen floor to gather up crumbs and dust.",
+      "It involves long, smooth strokes that push loose dirt toward a single pile, usually in a corner.",
+      "Unlike mopping, this task is done dry, and the debris is typically collected with a dustpan at the end.",
+      "Whether clearing fallen leaves from a porch or tidying a hardwood floor before company arrives, this is what you are doing when you push a broom back and forth."
+    ],
+    "close": [
+      "sweep",
+      "swept",
+      "sweeps",
+      "sweeper",
+      "sweepy",
+      "brushing",
+      "dusting",
+      "cleaning"
+    ],
+    "id": 285,
+    "date": "2026-12-15"
+  },
+  {
+    "answer": "sweep",
+    "partOfSpeech": "Verb",
+    "difficulty": "EASY",
+    "sentences": [
+      "This action moves across a surface in one broad, continuous motion.",
+      "When you grab a broom after dinner and clean the kitchen floor, you do this.",
+      "It can also describe a team winning every single game in a playoff series without a single loss.",
+      "Unlike scrubbing or wiping, it typically involves pushing loose debris — like crumbs or dust — from one place to another.",
+      "If you pick up a broom and move it back and forth across the floor to gather dirt into a pile, you are doing exactly this."
+    ],
+    "close": [
+      "sweeps",
+      "swept",
+      "sweeping",
+      "sweeper",
+      "brush",
+      "clean",
+      "wipe"
+    ],
+    "id": 284,
+    "date": "2026-12-14"
+  },
+  {
     "answer": "latch",
     "partOfSpeech": "Noun (singular)",
     "difficulty": "WILDCARD",
