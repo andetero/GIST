@@ -1,5 +1,30 @@
 [
   {
+    "answer": "cozy",
+    "partOfSpeech": "Adjective",
+    "difficulty": "MEDIUM",
+    "sentences": [
+      "There is a particular quality that makes a small space feel like an embrace rather than a constraint.",
+      "It often involves soft textures, warm lighting, and the sense that the outside world cannot quite reach you.",
+      "A reading nook with a blanket, a steaming mug, and rain tapping the window is considered a perfect example.",
+      "The word describes a feeling distinct from merely warm or comfortable — it carries a specific sense of snugness and contentment, like being tucked in rather than simply seated.",
+      "Real estate listings use it to describe a small but inviting room, and coffee shops spend considerable effort achieving exactly this atmosphere with dim lamps and overstuffed chairs."
+    ],
+    "close": [
+      "coziness",
+      "cozily",
+      "cozier",
+      "coziest",
+      "cozy up",
+      "snug",
+      "homey",
+      "warm",
+      "comfy"
+    ],
+    "id": 286,
+    "date": "2026-12-16"
+  },
+  {
     "answer": "sweeping",
     "partOfSpeech": "Verb (present participle)",
     "difficulty": "EASY",
