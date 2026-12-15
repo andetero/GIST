@@ -1,5 +1,52 @@
 [
   {
+    "answer": "delegate",
+    "partOfSpeech": "Verb (infinitive)",
+    "difficulty": "HARD",
+    "sentences": [
+      "Some tasks multiply faster than any single person can carry them.",
+      "The art lies not in doing everything yourself, but in knowing what to hand off and to whom.",
+      "A manager who cannot master this skill becomes a bottleneck, while one who does frees themselves for higher-level thinking.",
+      "Unlike simply assigning a task, this act involves transferring both the responsibility and the authority to complete it.",
+      "A CEO who asks a department head to represent the company at a conference, with full power to sign agreements on its behalf, is doing exactly this."
+    ],
+    "close": [
+      "delegating",
+      "delegated",
+      "delegates",
+      "delegation",
+      "assign",
+      "entrust",
+      "empower",
+      "deputize"
+    ],
+    "id": 288,
+    "date": "2026-12-18"
+  },
+  {
+    "answer": "rustle",
+    "partOfSpeech": "Verb",
+    "difficulty": "MEDIUM",
+    "sentences": [
+      "Some sounds are so faint they barely register, yet they immediately signal that something nearby is in motion.",
+      "This particular sound is dry and papery, produced by light contact or gentle friction rather than any impact.",
+      "Walking through fallen autumn leaves, flipping through the pages of a newspaper, or brushing past a plastic bag all produce this same sound.",
+      "Unlike a crinkle or a crackle, this word suggests a continuous, soft, whispering quality — the sound a mouse makes moving through dry grass.",
+      "If you hear it coming from behind the bushes on a still night, your ears perk up, because that subtle friction-sound of dry leaves or fabric shifting is both quiet and impossible to ignore."
+    ],
+    "close": [
+      "rustling",
+      "rustled",
+      "rustles",
+      "rustler",
+      "swish",
+      "whisper",
+      "shuffle"
+    ],
+    "id": 287,
+    "date": "2026-12-17"
+  },
+  {
     "answer": "cozy",
     "partOfSpeech": "Adjective",
     "difficulty": "MEDIUM",
