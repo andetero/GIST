@@ -1,5 +1,30 @@
 [
   {
+    "answer": "procrastinate",
+    "partOfSpeech": "Verb (infinitive)",
+    "difficulty": "HARD",
+    "sentences": [
+      "Tomorrow has a remarkable way of absorbing everything that today refuses to hold.",
+      "It is a behavior that feels like rest but carries the quiet weight of unfinished obligation.",
+      "Psychologists distinguish it from laziness: a person doing this often knows exactly what they should be doing and chooses something else instead.",
+      "Unlike simply delaying a task for practical reasons, this involves avoiding it despite expecting to be worse off for the avoidance.",
+      "The student who reorganizes their entire desk, browses their phone, and makes a third cup of coffee — all while a deadline looms — is doing exactly this."
+    ],
+    "close": [
+      "procrastinating",
+      "procrastinated",
+      "procrastination",
+      "procrastinator",
+      "delay",
+      "postpone",
+      "defer",
+      "dawdle",
+      "stall"
+    ],
+    "id": 289,
+    "date": "2026-12-19"
+  },
+  {
     "answer": "delegate",
     "partOfSpeech": "Verb (infinitive)",
     "difficulty": "HARD",
