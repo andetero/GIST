@@ -1,5 +1,29 @@
 [
   {
+    "answer": "rust",
+    "partOfSpeech": "Noun (singular)",
+    "difficulty": "WILDCARD",
+    "sentences": [
+      "It is a slow process, invisible at first, that transforms a material's surface through a chemical reaction with air and moisture.",
+      "The result is a flaky, brittle coating that weakens the original material from the outside in.",
+      "Iron and steel are especially vulnerable, and you can see the effects on old nails, abandoned cars, or uncoated bridges left out in the rain.",
+      "The color it produces is a distinctive reddish-brown, often described as earthy or burnt orange, which can stain concrete and clothing alike.",
+      "A classic sign of neglect, it's what turns a bike chain stiff after a winter outdoors — iron oxide forming wherever protective paint has chipped away."
+    ],
+    "close": [
+      "rusting",
+      "rusted",
+      "rusty",
+      "corrode",
+      "corrosion",
+      "oxidation",
+      "tarnish",
+      "rusts"
+    ],
+    "id": 290,
+    "date": "2026-12-20"
+  },
+  {
     "answer": "procrastinate",
     "partOfSpeech": "Verb (infinitive)",
     "difficulty": "HARD",
