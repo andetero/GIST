@@ -1,5 +1,28 @@
 [
   {
+    "answer": "draft",
+    "partOfSpeech": "Noun (singular)",
+    "difficulty": "EASY",
+    "sentences": [
+      "It can be an early version of something, or an unwanted chill sneaking through a window on a cold day.",
+      "When a writer finishes the first rough version of a story before revising it, that early attempt has a specific name.",
+      "In sports, teams take turns selecting new players from a pool of available talent through this same process.",
+      "Beer served straight from a tap rather than a bottle is often described using this word.",
+      "Whether you feel cold air blowing under a door, pick up an NFL player, or hand your teacher a rough essay, you're dealing with one of the many meanings of this single word."
+    ],
+    "close": [
+      "drafts",
+      "drafted",
+      "drafting",
+      "drafter",
+      "sketch",
+      "outline",
+      "version"
+    ],
+    "id": 291,
+    "date": "2026-12-21"
+  },
+  {
     "answer": "rust",
     "partOfSpeech": "Noun (singular)",
     "difficulty": "WILDCARD",
