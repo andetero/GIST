@@ -1,5 +1,30 @@
 [
   {
+    "answer": "linger",
+    "partOfSpeech": "Verb",
+    "difficulty": "MEDIUM",
+    "sentences": [
+      "Some moments resist ending, stretching themselves out longer than expected.",
+      "It describes the way a guest stays at the door after saying goodbye, or the way a song keeps playing in your head hours after you heard it.",
+      "The smell of coffee in the morning or perfume in an empty room can do this long after the source is gone.",
+      "Unlike simply staying or waiting, the word implies a reluctance to leave — a slow, almost unwilling departure.",
+      "When someone stands on the porch after a party, chatting just a little longer than necessary before finally walking to their car, that is exactly what they are doing."
+    ],
+    "close": [
+      "lingers",
+      "lingered",
+      "lingering",
+      "linger on",
+      "loiter",
+      "dawdle",
+      "tarry",
+      "hover",
+      "remain"
+    ],
+    "id": 294,
+    "date": "2026-12-24"
+  },
+  {
     "answer": "fragrant",
     "partOfSpeech": "Adjective",
     "difficulty": "MEDIUM",
