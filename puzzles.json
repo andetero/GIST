@@ -1,5 +1,30 @@
 [
   {
+    "answer": "dreary",
+    "partOfSpeech": "Adjective",
+    "difficulty": "HARD",
+    "sentences": [
+      "It sits in the grey overlap between sadness and boredom, belonging fully to neither.",
+      "A landscape described this way typically features low skies, bare branches, and an absence of color or warmth.",
+      "It is often applied to both weather and routine — a Monday morning commute in November might earn this label just as readily as a rainswept moor.",
+      "Unlike 'gloomy,' which leans toward darkness and foreboding, this word emphasizes a weary, colorless dullness rather than menace or despair.",
+      "Edgar Allan Poe opens 'The Raven' with 'Once upon a midnight dreary,' using exactly this word to set a tone that is exhausted and bleak rather than frightening."
+    ],
+    "close": [
+      "drear",
+      "drearily",
+      "dreariness",
+      "drearisome",
+      "gloomy",
+      "dull",
+      "bleak",
+      "dismal",
+      "somber"
+    ],
+    "id": 295,
+    "date": "2026-12-25"
+  },
+  {
     "answer": "linger",
     "partOfSpeech": "Verb",
     "difficulty": "MEDIUM",
