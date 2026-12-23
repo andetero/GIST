@@ -1,5 +1,28 @@
 [
   {
+    "answer": "squeaky",
+    "partOfSpeech": "Adjective",
+    "difficulty": "HARD",
+    "sentences": [
+      "There is a quality that belongs to things that have not yet been fully broken in.",
+      "It sits at the high end of the sonic spectrum, produced when two surfaces meet with just enough friction to protest.",
+      "A door hinge that needs oil, a floorboard that betrays a midnight snack run, and a rubber toy compressed in a dog's mouth all share this trait.",
+      "Unlike shrill, which describes a voice, or creaky, which suggests age and wear, this word can imply newness — as in shoes that announce every step across a quiet room.",
+      "The phrase '_____ clean' uses it to evoke something so spotless it practically emits that high-pitched sound when you run a finger across it."
+    ],
+    "close": [
+      "squeak",
+      "squeaking",
+      "squeaked",
+      "squeaks",
+      "creaky",
+      "shrill",
+      "squeal"
+    ],
+    "id": 296,
+    "date": "2026-12-26"
+  },
+  {
     "answer": "dreary",
     "partOfSpeech": "Adjective",
     "difficulty": "HARD",
