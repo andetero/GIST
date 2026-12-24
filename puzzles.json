@@ -1,5 +1,28 @@
 [
   {
+    "answer": "lather",
+    "partOfSpeech": "Noun (singular)",
+    "difficulty": "WILDCARD",
+    "sentences": [
+      "It forms when agitation meets a soapy or sudsy substance, trapping air into a soft, creamy mass.",
+      "Its texture is light and foamy, and it clings to surfaces while doing its cleaning or conditioning work.",
+      "Barbers once applied it generously to a customer's face before drawing a straight razor across the skin.",
+      "Horses produce a similar frothy sweat around their necks and flanks after a hard run, which shares its name.",
+      "When you work a bar of soap between wet hands or use a shaving brush, the slick white foam you build up is exactly this."
+    ],
+    "close": [
+      "foam",
+      "suds",
+      "froth",
+      "lathered",
+      "lathering",
+      "lathers",
+      "latter"
+    ],
+    "id": 297,
+    "date": "2026-12-27"
+  },
+  {
     "answer": "squeaky",
     "partOfSpeech": "Adjective",
     "difficulty": "HARD",
