@@ -1,5 +1,29 @@
 [
   {
+    "answer": "stale",
+    "partOfSpeech": "Adjective",
+    "difficulty": "EASY",
+    "sentences": [
+      "Something that was once fresh and appealing can lose that quality simply by sitting around too long.",
+      "Bread left out on the counter overnight often becomes this way — hard, dry, and no longer pleasant to eat.",
+      "The same thing happens to crackers, chips, or cereal once their bag or box has been left open for a few days.",
+      "It describes not just food, but also jokes or news stories that feel old and tired because everyone has already heard them.",
+      "When you open a bag of bread and it feels tough instead of soft, or bite into a cookie that has gone hard and flavorless, that is exactly this."
+    ],
+    "close": [
+      "staleness",
+      "staling",
+      "staled",
+      "stales",
+      "old",
+      "flat",
+      "musty",
+      "dried-out"
+    ],
+    "id": 299,
+    "date": "2026-12-29"
+  },
+  {
     "answer": "kettle",
     "partOfSpeech": "Noun (singular)",
     "difficulty": "EASY",
