@@ -1,5 +1,29 @@
 [
   {
+    "answer": "folded",
+    "partOfSpeech": "Verb (past participle)",
+    "difficulty": "MEDIUM",
+    "sentences": [
+      "Something that was open and flat became smaller by bringing its parts together.",
+      "This action is often done deliberately, creating neat layers or creases along a straight line.",
+      "A parent does this to a fitted sheet fresh from the dryer, or to a child's drawing before slipping it into an envelope.",
+      "In poker, a player who does this with their hand gives up their cards and exits the round rather than matching the bet.",
+      "The past tense of this verb describes paper that has been pressed into halves or thirds, like a letter tucked inside an envelope."
+    ],
+    "close": [
+      "fold",
+      "folds",
+      "folding",
+      "creased",
+      "collapsed",
+      "tucked",
+      "bent",
+      "wrapped"
+    ],
+    "id": 300,
+    "date": "2026-12-30"
+  },
+  {
     "answer": "stale",
     "partOfSpeech": "Adjective",
     "difficulty": "EASY",
