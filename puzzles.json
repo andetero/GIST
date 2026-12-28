@@ -1,5 +1,29 @@
 [
   {
+    "answer": "sticky",
+    "partOfSpeech": "Adjective",
+    "difficulty": "MEDIUM",
+    "sentences": [
+      "Some qualities are hard to shake once they attach themselves to you.",
+      "Surfaces with this property tend to hold onto whatever they touch, refusing to let go easily.",
+      "Honey, tape, and freshly painted walls all share this characteristic, often leaving residue on your fingers.",
+      "Beyond physical surfaces, the word also describes an awkward or tricky situation — like being caught in a lie or owing someone a favor.",
+      "Whether you're pulling your shoe off a movie theater floor or trying to exit an uncomfortable conversation, you're dealing with something best described by this one word."
+    ],
+    "close": [
+      "stick",
+      "sticking",
+      "stickiness",
+      "stuck",
+      "sticks",
+      "tacky",
+      "clingy",
+      "adhesive"
+    ],
+    "id": 301,
+    "date": "2026-12-31"
+  },
+  {
     "answer": "folded",
     "partOfSpeech": "Verb (past participle)",
     "difficulty": "MEDIUM",
