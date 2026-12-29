@@ -1,5 +1,30 @@
 [
   {
+    "answer": "tangled",
+    "partOfSpeech": "Verb (past participle)",
+    "difficulty": "HARD",
+    "sentences": [
+      "Order went in, but something else entirely came out.",
+      "What began as separate, parallel paths ended up crossing, looping, and catching on one another.",
+      "A fisherman knows this frustration well, as does anyone who has pulled headphones from a pocket.",
+      "Unlike something merely twisted or knotted at a single point, this condition involves many overlapping snags spread throughout.",
+      "When you try to separate the parts, pulling one strand only tightens another — a mess that resists simple, linear undoing."
+    ],
+    "close": [
+      "tangle",
+      "tangling",
+      "tangles",
+      "knotted",
+      "snarled",
+      "matted",
+      "entangled",
+      "twisted",
+      "jumbled"
+    ],
+    "id": 302,
+    "date": "2027-01-01"
+  },
+  {
     "answer": "sticky",
     "partOfSpeech": "Adjective",
     "difficulty": "MEDIUM",
