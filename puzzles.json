@@ -1,5 +1,29 @@
 [
   {
+    "answer": "drowsy",
+    "partOfSpeech": "Adjective",
+    "difficulty": "HARD",
+    "sentences": [
+      "It lives in the heavy-lidded hours, neither fully in the waking world nor gone from it.",
+      "The body is still upright, but the mind has already begun to drift, pulled by a slow, warm current.",
+      "It is a state often brought on by a large meal, a long car ride, or the steady drone of a lecture on a warm afternoon.",
+      "Unlike deep sleep, it can be shaken off with a sharp sound or a splash of cold water, though the urge to sink back is strong.",
+      "Warning labels on cold medicine and antihistamines often list it as a side effect, cautioning against driving or operating machinery while in this condition."
+    ],
+    "close": [
+      "sleepy",
+      "drowsiness",
+      "drowsily",
+      "groggy",
+      "lethargic",
+      "sluggish",
+      "somnolent",
+      "dozy"
+    ],
+    "id": 303,
+    "date": "2027-01-02"
+  },
+  {
     "answer": "tangled",
     "partOfSpeech": "Verb (past participle)",
     "difficulty": "HARD",
