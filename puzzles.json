@@ -1,5 +1,29 @@
 [
   {
+    "answer": "steep",
+    "partOfSpeech": "Adjective",
+    "difficulty": "WILDCARD",
+    "sentences": [
+      "Some things in life demand more than you expect — more effort, more cost, more courage — before you can get what you want.",
+      "The word applies equally to a hillside that leaves you breathless and to a price tag that makes you hesitate at the checkout.",
+      "Hikers planning a trail to a mountain summit often check the elevation gain first, knowing a punishing climb could mean turning back.",
+      "In everyday conversation, someone might say a $20 cup of coffee is a bit much, using exactly this word to describe the unreasonable cost.",
+      "Whether describing a cliff face that drops nearly straight down or a demand that far exceeds what seems fair, this adjective signals something sharply beyond the comfortable middle ground."
+    ],
+    "close": [
+      "steeper",
+      "steepest",
+      "steeply",
+      "steepness",
+      "sharp",
+      "sheer",
+      "abrupt",
+      "precipitous"
+    ],
+    "id": 304,
+    "date": "2027-01-03"
+  },
+  {
     "answer": "drowsy",
     "partOfSpeech": "Adjective",
     "difficulty": "HARD",
