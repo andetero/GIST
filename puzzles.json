@@ -1,5 +1,28 @@
 [
   {
+    "answer": "stack",
+    "partOfSpeech": "Noun (singular)",
+    "difficulty": "EASY",
+    "sentences": [
+      "Things piled neatly on top of one another form this familiar shape.",
+      "When you finish reading the Sunday newspaper, you might leave a tidy one on the coffee table before recycling it.",
+      "Pancakes are often served this way at breakfast, layered one on top of another and drizzled with syrup.",
+      "The word can describe a neat, orderly arrangement of identical flat objects, like a pile of plates or a set of folded towels.",
+      "At a library, a large organized section of shelved books is often called the same name, and a fresh deck of cards sits in this form before being dealt."
+    ],
+    "close": [
+      "stacks",
+      "stacked",
+      "stacking",
+      "pile",
+      "heap",
+      "mound",
+      "layer"
+    ],
+    "id": 305,
+    "date": "2027-01-04"
+  },
+  {
     "answer": "steep",
     "partOfSpeech": "Adjective",
     "difficulty": "WILDCARD",
