@@ -1,5 +1,29 @@
 [
   {
+    "answer": "polish",
+    "partOfSpeech": "Verb",
+    "difficulty": "EASY",
+    "sentences": [
+      "A little effort can take something dull and make it shine.",
+      "People do this to shoes before a job interview or a wedding to make them look their best.",
+      "It involves rubbing a surface with a cloth or special liquid until it gleams and reflects light.",
+      "You can also do this to silverware, furniture, or fingernails using specific products made for each material.",
+      "Whether you're using shoe cream on leather boots or buffing a car hood to a high shine, the goal is always a smooth, glossy finish."
+    ],
+    "close": [
+      "polished",
+      "polishing",
+      "polishes",
+      "shine",
+      "buff",
+      "buffing",
+      "gloss",
+      "sheen"
+    ],
+    "id": 306,
+    "date": "2027-01-05"
+  },
+  {
     "answer": "stack",
     "partOfSpeech": "Noun (singular)",
     "difficulty": "EASY",
